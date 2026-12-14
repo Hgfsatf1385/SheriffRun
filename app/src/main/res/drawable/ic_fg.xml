@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- sheriff star -->
+    <path android:fillColor="#FFD54F" android:strokeColor="#7A4A12" android:strokeWidth="2.5" android:strokeLineJoin="round"
+        android:pathData="M54,42L60,56L75,57L63,66L68,81L54,72L40,81L45,66L33,57L48,56Z"/>
+    <path android:fillColor="#FFF3C4" android:pathData="M54,58a6,6 0,1 1,-0.1 0z"/>
+    <!-- cowboy hat -->
+    <path android:fillColor="#4A2C12" android:pathData="M40,40L43,24Q48,20 54,25Q60,20 65,24L68,40Z"/>
+    <path android:fillColor="#4A2C12" android:pathData="M25,36Q35,46 54,43Q73,46 83,36Q81,50 54,49Q27,50 25,36Z"/>
+    <path android:fillColor="#B91C1C" android:pathData="M41,36H67L68,41H40Z"/>
+</vector>
